@@ -1,0 +1,11 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# .NET
+**/bin/
+**/obj/
+
+# OS/editor
+.DS_Store
+.vscode/
